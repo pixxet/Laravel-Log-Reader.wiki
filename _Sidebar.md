@@ -1,4 +1,5 @@
-#### Installation overview
+#### Screenshot overview
 ***
-* [For Laravel 4.2](https://github.com/pixxet/Laravel-Log-Reader/wiki/_Install-on-Laravel-4.2)
-* [For Laravel 5+](https://github.com/pixxet/Laravel-Log-Reader/wiki/Installation)
+* [Listing the log entries](#listing-the-log-entries)
+* [Expanding detail of one log entry](#expanding-detail-of-one-log-entry)
+* [Working via Artisan CLI](#working-via-artisan-cli)
