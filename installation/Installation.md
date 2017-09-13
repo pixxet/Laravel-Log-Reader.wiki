@@ -15,7 +15,7 @@ You can install this package through [Composer](https://getcomposer.org).
 Open your project's `composer.json` file and put following line to `require` section:
 
 ```
-"jackiedo/log-reader": "2.*"
+"pixxet/log-reader": "2.*"
 ```
 
 ##### Step 2: Update your application
@@ -25,7 +25,7 @@ Run the composer update command in your command line interface:
 composer update
 ```
 
-> *__Note__: Instead of performing the above two steps, you can perform faster with the `composer require jackiedo/log-reader:2.*` command in your command line interface.*
+> *__Note__: Instead of performing the above two steps, you can perform faster with the `composer require pixxet/log-reader:2.*` command in your command line interface.*
 
 ##### Step 3: Adding service provider.
 Once update operation completes, the third step is add the service provider. Open the app configuration file (usually is `config/app.php`), and add a new line to the providers array:

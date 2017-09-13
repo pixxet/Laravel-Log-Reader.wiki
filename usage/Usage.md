@@ -400,6 +400,11 @@ $parser = new \YourNamespace\YourOwnLogParser;
 LogReader::setLogParser($parser)->get();
 ```
 
+### Setting your own log disk
+By default, Laravel Log Reader uses the value of the `disk` key in your the `log-reader.php` configuration file as the disk the directory contains your all log files is on. If you need this changed just set a different disk using:
+
+    LogReader::setLogDisk('aws');
+
 ### Setting your own log path
 By default, Laravel Log Reader uses the value of the `path` key in your the `log-reader.php` configuration file as the path to the directory contains your all log files. If you need this changed just set a different path using:
 
